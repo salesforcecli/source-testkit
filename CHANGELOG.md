@@ -1,3 +1,12 @@
+## [2.2.278](https://github.com/salesforcecli/source-testkit/compare/2.2.277...2.2.278) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#851](https://github.com/salesforcecli/source-testkit/issues/851)) ([476b97c](https://github.com/salesforcecli/source-testkit/commit/476b97c9981711dec16a84691ddf884400ac6434))
+
+
+
 ## [2.2.277](https://github.com/salesforcecli/source-testkit/compare/2.2.276...2.2.277) (2026-12-05)
 
 
