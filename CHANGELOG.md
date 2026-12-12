@@ -1,3 +1,12 @@
+## [2.2.283](https://github.com/salesforcecli/source-testkit/compare/2.2.282...2.2.283) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([#852](https://github.com/salesforcecli/source-testkit/issues/852)) ([7dcc79b](https://github.com/salesforcecli/source-testkit/commit/7dcc79b029a29f448f41284f3e8938944a4ee968))
+
+
+
 ## [2.2.282](https://github.com/salesforcecli/source-testkit/compare/2.2.281...2.2.282) (2026-12-12)
 
 
