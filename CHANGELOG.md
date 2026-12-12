@@ -1,3 +1,12 @@
+## [2.2.282](https://github.com/salesforcecli/source-testkit/compare/2.2.281...2.2.282) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/cli-plugins-testkit from 5.3.96 to 5.3.98 ([#853](https://github.com/salesforcecli/source-testkit/issues/853)) ([e23f2f9](https://github.com/salesforcecli/source-testkit/commit/e23f2f9f83894d81ab0df2131fd25cf0580550d6))
+
+
+
 ## [2.2.281](https://github.com/salesforcecli/source-testkit/compare/2.2.280...2.2.281) (2026-12-12)
 
 
