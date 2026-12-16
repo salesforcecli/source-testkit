@@ -1,3 +1,12 @@
+## [2.2.284](https://github.com/salesforcecli/source-testkit/compare/2.2.283...2.2.284) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#856](https://github.com/salesforcecli/source-testkit/issues/856)) ([a8b8428](https://github.com/salesforcecli/source-testkit/commit/a8b8428839d4d3d1f1d6db10c5cfe6d8a13b8481))
+
+
+
 ## [2.2.283](https://github.com/salesforcecli/source-testkit/compare/2.2.282...2.2.283) (2026-12-12)
 
 
