@@ -1,3 +1,12 @@
+## [2.2.285](https://github.com/salesforcecli/source-testkit/compare/2.2.284...2.2.285) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/source-deploy-retrieve ([#860](https://github.com/salesforcecli/source-testkit/issues/860)) ([5586aad](https://github.com/salesforcecli/source-testkit/commit/5586aade9ebfd1d7343273c8aaa87686e5b1842f))
+
+
+
 ## [2.2.284](https://github.com/salesforcecli/source-testkit/compare/2.2.283...2.2.284) (2026-12-16)
 
 
