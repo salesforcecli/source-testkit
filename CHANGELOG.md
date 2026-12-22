@@ -1,3 +1,12 @@
+## [2.2.287](https://github.com/salesforcecli/source-testkit/compare/2.2.286...2.2.287) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#861](https://github.com/salesforcecli/source-testkit/issues/861)) ([d20ce83](https://github.com/salesforcecli/source-testkit/commit/d20ce839156ce36052f2e812bdc57b8ff4cbe424))
+
+
+
 ## [2.2.286](https://github.com/salesforcecli/source-testkit/compare/2.2.285...2.2.286) (2026-12-20)
 
 
