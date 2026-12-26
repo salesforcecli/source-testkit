@@ -1,3 +1,12 @@
+## [2.2.289](https://github.com/salesforcecli/source-testkit/compare/2.2.288...2.2.289) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/core from 9.6.6 to 9.8.3 ([#863](https://github.com/salesforcecli/source-testkit/issues/863)) ([13a4e24](https://github.com/salesforcecli/source-testkit/commit/13a4e2470611a333b7176309350819e1f8919d73))
+
+
+
 ## [2.2.288](https://github.com/salesforcecli/source-testkit/compare/2.2.287...2.2.288) (2026-12-26)
 
 
