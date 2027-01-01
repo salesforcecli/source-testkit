@@ -1,3 +1,12 @@
+## [2.2.292](https://github.com/salesforcecli/source-testkit/compare/2.2.291...2.2.292) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([#866](https://github.com/salesforcecli/source-testkit/issues/866)) ([9b5b8bd](https://github.com/salesforcecli/source-testkit/commit/9b5b8bd2e7fbbe482ea767d1976aa326efb28641))
+
+
+
 ## [2.2.291](https://github.com/salesforcecli/source-testkit/compare/2.2.290...2.2.291) (2027-01-01)
 
 
