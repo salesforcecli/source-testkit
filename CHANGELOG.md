@@ -1,3 +1,12 @@
+## [2.2.291](https://github.com/salesforcecli/source-testkit/compare/2.2.290...2.2.291) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.14 ([#865](https://github.com/salesforcecli/source-testkit/issues/865)) ([e584b42](https://github.com/salesforcecli/source-testkit/commit/e584b42cb7a0e872ce2467e04da9492bd79f0037))
+
+
+
 ## [2.2.290](https://github.com/salesforcecli/source-testkit/compare/2.2.289...2.2.290) (2026-12-26)
 
 
